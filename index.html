@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roselmar de Souza — Desenvolvedor Front-end</title>
+  <meta name="description" content="Portfólio de Roselmar de Souza, desenvolvedor Front-end especializado em HTML5, CSS3, JavaScript, Tailwind CSS e Bootstrap. Confira projetos, tecnologias e formas de contato." />
+  <meta name="keywords" content="desenvolvedor front-end, portfólio, html5, css3, javascript, tailwind css, bootstrap, web developer" />
+  <meta name="author" content="Roselmar de Souza" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://roselmardesouza.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Roselmar de Souza — Desenvolvedor Front-end" />
+  <meta property="og:description" content="Portfólio de Roselmar de Souza, desenvolvedor Front-end apaixonado por criar interfaces modernas e performáticas." />
+  <meta property="og:image" content="assets/images/hero-illustration.svg" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Roselmar de Souza — Desenvolvedor Front-end" />
+  <meta name="twitter:description" content="Portfólio de Roselmar de Souza, desenvolvedor Front-end apaixonado por criar interfaces modernas e performáticas." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#hero" class="logo">Roselmar<span>.</span></a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="#hero">Início</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#tecnologias">Tecnologias</a>
+        <a class="nav-link" href="#projetos">Projetos</a>
+        <a class="nav-link" href="#contato">Contato</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <canvas id="particle-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-greeting"><span class="wave">👋</span> Olá, eu sou</p>
+            <h1 class="hero-title">Roselmar <span class="text-gradient">de Souza</span></h1>
+            <p class="hero-role">
+              <span data-typing='["Desenvolvedor Front-end", "Criador de interfaces", "Apaixonado por código limpo"]'></span><span class="typing-cursor" aria-hidden="true"></span>
+            </p>
+            <p class="hero-desc">
+              Transformo ideias em interfaces modernas, rápidas e agradáveis de usar.
+              Combino HTML5, CSS3 e JavaScript com Tailwind CSS e Bootstrap para
+              construir experiências digitais com atenção a cada detalhe.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projetos" class="btn btn-primary">
+                Ver Projetos
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
+            </div>
+
+            <div class="hero-social" aria-label="Redes sociais">
+              <a class="hero-social-link" href="https://github.com/roselmarsouzaa" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg>
+              </a>
+              <a class="hero-social-link" href="https://www.linkedin.com/in/roselmar-souza/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0z"/></svg>
+              </a>
+              <a class="hero-social-link" href="#contato" aria-label="E-mail">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-visual-frame">
+              <img src="assets/images/hero-illustration.svg" alt="Ilustração de um editor de código representando desenvolvimento front-end" width="440" height="440" loading="eager" />
+            </div>
+            <div class="hero-badge hero-badge--top"><span class="dot" aria-hidden="true"></span> Disponível para projetos</div>
+            <div class="hero-badge hero-badge--bottom">🚀 Sempre aprendendo</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="mouse"><span class="wheel"></span></span>
+        Rolar
+      </div>
+    </section>
+
+    <!-- ==================== SOBRE ==================== -->
+    <section id="sobre" class="section">
+      <div class="container section-inner">
+        <div class="about-grid">
+          <div class="about-photo-wrap reveal">
+            <div class="about-photo-glow" aria-hidden="true"></div>
+            <div class="about-photo">
+              <img src="assets/images/profile-placeholder.png" alt="Foto ilustrativa de Roselmar de Souza" width="400" height="500" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="about-text">
+            <p class="eyebrow reveal">Sobre mim</p>
+            <h2 class="section-title reveal">Construindo interfaces com atenção aos detalhes</h2>
+            <p class="reveal reveal-delay-1">
+              Tenho 24 anos e estou construindo minha carreira como desenvolvedor Front-end.
+              Gosto de transformar layouts em código organizado, acessível e com boa performance,
+              sempre buscando aprender algo novo a cada projeto.
+            </p>
+            <p class="reveal reveal-delay-2">
+              Meu foco é entregar interfaces que unam estética e usabilidade, com um processo
+              de trabalho organizado do primeiro esboço até o deploy final. Estou em constante
+              evolução técnica e pronto para novos desafios e oportunidades.
+            </p>
+
+            <div class="about-cards">
+              <article class="about-card reveal reveal-delay-1">
+                <p class="about-card-value">24</p>
+                <p class="about-card-label">Anos</p>
+              </article>
+              <article class="about-card reveal reveal-delay-2">
+                <p class="about-card-value">Front-end</p>
+                <p class="about-card-label">Especialidade</p>
+              </article>
+              <article class="about-card reveal reveal-delay-4">
+                <p class="about-card-value">∞</p>
+                <p class="about-card-label">Sempre aprendendo</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECNOLOGIAS ==================== -->
+    <section id="tecnologias" class="section">
+      <div class="container section-inner">
+        <div class="section-header centered">
+          <p class="eyebrow reveal">Stack técnica</p>
+          <h2 class="section-title reveal">Tecnologias que utilizo</h2>
+          <p class="section-desc reveal reveal-delay-1">Ferramentas que uso no dia a dia para criar interfaces modernas e responsivas.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <img class="skill-icon" src="assets/icons/html5.svg" alt="" width="44" height="44" loading="lazy" />
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">Estrutura semântica e acessível para a web.</p>
+          </article>
+          <article class="skill-card reveal reveal-delay-1">
+            <img class="skill-icon" src="assets/icons/css3.svg" alt="" width="44" height="44" loading="lazy" />
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">Layouts modernos com Flexbox e Grid.</p>
+          </article>
+          <article class="skill-card reveal reveal-delay-2">
+            <img class="skill-icon" src="assets/icons/javascript.svg" alt="" width="44" height="44" loading="lazy" />
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Interatividade e lógica no lado do cliente.</p>
+          </article>
+          <article class="skill-card reveal reveal-delay-3">
+            <img class="skill-icon" src="assets/icons/tailwind.svg" alt="" width="44" height="44" loading="lazy" />
+            <h3 class="skill-name">Tailwind CSS</h3>
+            <p class="skill-desc">Estilização utilitária rápida e consistente.</p>
+          </article>
+          <article class="skill-card reveal reveal-delay-4">
+            <img class="skill-icon" src="assets/icons/bootstrap.svg" alt="" width="44" height="44" loading="lazy" />
+            <h3 class="skill-name">Bootstrap</h3>
+            <p class="skill-desc">Componentes prontos para prototipar com agilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJETOS ==================== -->
+    <section id="projetos" class="section">
+      <div class="container section-inner">
+        <div class="section-header centered">
+          <p class="eyebrow reveal">Portfólio</p>
+          <h2 class="section-title reveal">Projetos em destaque</h2>
+          <p class="section-desc reveal reveal-delay-1">Uma seleção de projetos desenvolvidos para praticar e aplicar boas práticas de front-end.</p>
+        </div>
+
+        <div class="projects-grid projects-grid--empty">
+          <div class="projects-placeholder reveal">
+            <p class="projects-placeholder-label">Em construção</p>
+            <h3 class="projects-placeholder-title">Projetos em breve</h3>
+            <p class="projects-placeholder-desc">
+              Estou preparando essa seção para receber meus projetos assim que forem publicados.
+              Por enquanto, o espaço fica reservado para mostrar que o portfólio está em evolução.
+            </p>
+          </div>
+
+          <!--
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/images/project-1.svg" alt="Miniatura do projeto Loja Virtual" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Loja Virtual</h3>
+              <p class="project-desc">E-commerce responsivo com carrinho de compras, filtros de produtos e checkout simulado.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-thumb">
+              <img src="assets/images/project-2.svg" alt="Miniatura do projeto Painel Administrativo" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Painel Administrativo</h3>
+              <p class="project-desc">Dashboard com gráficos, cards de estatísticas e navegação lateral responsiva.</p>
+              <div class="project-tags">
+                <span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-thumb">
+              <img src="assets/images/project-3.svg" alt="Miniatura do projeto Landing Page SaaS" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Landing Page SaaS</h3>
+              <p class="project-desc">Página de conversão com seções animadas, formulário de captura e design dark.</p>
+              <div class="project-tags">
+                <span class="tag">Tailwind CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/images/project-4.svg" alt="Miniatura do projeto Gerenciador de Tarefas" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Gerenciador de Tarefas</h3>
+              <p class="project-desc">Aplicação para organizar tarefas com drag and drop e armazenamento local.</p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span><span class="tag">CSS3</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-thumb">
+              <img src="assets/images/project-5.svg" alt="Miniatura do projeto Blog Pessoal" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Blog Pessoal</h3>
+              <p class="project-desc">Layout de blog com listagem de artigos, busca e leitura otimizada.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span><span class="tag">Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-thumb">
+              <img src="assets/images/project-6.svg" alt="Miniatura do projeto Aplicativo do Tempo" width="480" height="300" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Aplicativo do Tempo</h3>
+              <p class="project-desc">Consulta de previsão do tempo por cidade com ícones dinâmicos e API pública.</p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span><span class="tag">CSS3</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg> GitHub
+                </a>
+                <a class="project-link" href="#" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg> Demo
+                </a>
+              </div>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TIMELINE ==================== -->
+    <section id="trajetoria" class="section">
+      <div class="container section-inner">
+        <div class="section-header centered">
+          <p class="eyebrow reveal">Trajetória</p>
+          <h2 class="section-title reveal">Minha evolução até aqui</h2>
+          <p class="section-desc reveal reveal-delay-1">Uma linha do tempo simples com os principais passos da minha jornada em 2024.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-year">2026</span>
+            <h3 class="timeline-title">Início dos estudos em Front-end</h3>
+            <ul class="timeline-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-year">2026</span>
+            <h3 class="timeline-title">Aprofundamento com frameworks CSS</h3>
+            <ul class="timeline-list">
+              <li>Tailwind CSS</li><li>Bootstrap</li>
+            </ul>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-year">2026</span>
+            <h3 class="timeline-title">Primeiros projetos práticos</h3>
+            <ul class="timeline-list">
+              <li>Projetos autorais</li><li>Boas práticas de código</li>
+            </ul>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-year">2026</span>
+            <h3 class="timeline-title">Criação do portfólio profissional</h3>
+            <ul class="timeline-list">
+              <li>Portfólio</li><li>Organização de carreira</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== ESTATÍSTICAS ==================== -->
+    <section id="estatisticas" class="section">
+      <div class="container section-inner">
+        <div class="stats-grid">
+          <div class="reveal">
+            <p class="stat-value"><span data-counter="10">0</span><span class="suffix">+</span></p>
+            <p class="stat-label">Projetos</p>
+          </div>
+          <div class="reveal reveal-delay-1">
+            <p class="stat-value"><span data-counter="5">0</span><span class="suffix">+</span></p>
+            <p class="stat-label">Tecnologias</p>
+          </div>
+          <div class="reveal reveal-delay-2">
+            <p class="stat-value"><span data-counter="100">0</span><span class="suffix">%</span></p>
+            <p class="stat-label">Dedicação</p>
+          </div>
+          <div class="reveal reveal-delay-3">
+            <p class="stat-value text-gradient">∞</p>
+            <p class="stat-label">Sempre aprendendo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="section cta-section">
+      <div class="container section-inner">
+        <div class="cta-card reveal">
+          <h2 class="cta-title">Vamos transformar sua ideia em um projeto incrível.</h2>
+          <a href="#contato" class="btn btn-spac btn-primary">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTATO ==================== -->
+    <section id="contato" class="section">
+      <div class="container section-inner">
+        <div class="section-header centered">
+          <p class="eyebrow reveal">Contato</p>
+          <h2 class="section-title reveal">Vamos conversar?</h2>
+          <p class="section-desc reveal reveal-delay-1">Estou disponível para novos projetos e oportunidades. Escolha o melhor canal para falar comigo.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55C20.71 21.38 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/></svg></span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">https://github.com/roselmarsouzaa</span>
+          </a>
+          <a class="contact-card reveal reveal-delay-1" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0z"/></svg></span>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">https://www.linkedin.com/in/roselmar-souza/</span>
+          </a>
+          <a class="contact-card reveal reveal-delay-2" href="mailto:seuemail@exemplo.com">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></span>
+            <span class="contact-label">E-mail</span>
+            <span class="contact-value">roselmar.souzaa@gmail.com</span>
+          </a>
+          <a class="contact-card reveal reveal-delay-3" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.02 2C6.5 2 2.03 6.47 2.03 12c0 1.85.5 3.58 1.36 5.07L2 22l5.08-1.33A9.95 9.95 0 0 0 12.02 22C17.55 22 22 17.53 22 12S17.55 2 12.02 2zm0 18.06a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.02.79.8-2.95-.19-.3a8.06 8.06 0 1 1 6.84 3.77zm4.4-6.05c-.24-.12-1.43-.7-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4-.14-.01-.3-.01-.46-.01-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg></span>
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">(53) 9963-7516</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">Roselmar<span>.</span></a>
+        <p class="footer-copy">© <span id="current-year">2026</span> Roselmar de Souza. Todos os direitos reservados.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a class="footer-link" href="#sobre">Sobre</a>
+        <a class="footer-link" href="#projetos">Projetos</a>
+        <a class="footer-link" href="#contato">Contato</a>
+      </nav>
+
+      <a href="#hero" class="back-to-top" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>
